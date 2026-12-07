@@ -1,14 +1,14 @@
 {
-  "display_name": "Rust 1.100.0, test",
+  "display_name": "Rust 1.100.1, test",
   "language": [
     "Rust",
-    "1.100.0"
+    "1.100.1"
   ],
   "test_framework": [
     "test",
     ""
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/rust_test:69d77e0@sha256:a6a58ccfcd7b384bb6ed9d26f69621b892d9d3ad0ee9fbc55c1d6afc363b3f7f",
+  "image_name": "ghcr.io/cyber-dojo-languages/rust_test:5e63220@sha256:f384f0a93d02090a2c8d0a7bdebd982f6ef2d8b2f912bc41160dd5fc29e4eb44",
   "visible_filenames": [
     "src/lib.rs",
     "tests/lib_tests.rs",
